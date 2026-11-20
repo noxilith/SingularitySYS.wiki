@@ -55,7 +55,7 @@ and what you expected.
 
 `sudo sysreport` gathers what is needed to diagnose a problem (versions, kernel messages, boot and service state, the desktop's
 logs, disks and graphics hardware) into one text report, shows how big it is, and asks before uploading it to a paste service
-(dpaste, kept for 7 days) and printing the link. Give that link to whoever is helping you.
+(paste.c-net.org, kept for 180 days) and printing the link. Give that link to whoever is helping you. It makes one upload, only when you answer yes, and never retries.
 
 ```bash
 sudo sysreport             # collect, ask, upload, print the link

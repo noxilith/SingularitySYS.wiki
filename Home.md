@@ -16,6 +16,7 @@ signed binaries from a GitHub release; the base is glibc, with OpenRC as the def
 | Do the first things after the first boot | [First steps](First-steps) |
 | Understand and edit `system.toml` | [The declaration](The-declaration) |
 | Install, remove, upgrade software | [Packages](Packages) |
+| Install a program that only ships a `.deb` (Claude Desktop) | [Debian packages](Debian-packages) |
 | Go back to an earlier state | [Generations and rollback](Generations-and-rollback) |
 | Update or build the kernel, use a graphics card | [Kernel and graphics](Kernel-and-graphics) |
 | Wi-Fi, firewall, port forwarding, SSH | [Networking](Networking) |

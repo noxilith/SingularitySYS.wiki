@@ -7,6 +7,15 @@ application's own repository) the same way forge handles packages: the list live
 ## First time
 
 ```bash
+sudo forge flatpak install astralis
+```
+
+The first install sets everything up by itself (Flatpak from Debian, Flathub, and the Astralis remote, whose signing key
+comes with its .flatpakref file). `astralis` is a short name forge knows; for anything else use the application id.
+
+Or set Flatpak up without installing anything:
+
+```bash
 sudo forge flatpak setup
 ```
 

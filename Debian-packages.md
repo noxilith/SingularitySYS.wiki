@@ -7,11 +7,12 @@ their dependencies come along, and the result is a normal forge package called `
 ## Claude Desktop
 
 ```bash
-sudo forge deb source add debian        # where the dependencies come from (Debian trixie, main)
-sudo forge deb source add anthropic     # Anthropic's repository, which has Claude Desktop
-sudo forge deb update                   # download the package lists and check their signatures
 sudo forge deb install claude-desktop
 ```
+
+That is all: forge adds Debian (where the dependencies come from) and Anthropic's repository by itself the first time,
+shows the fingerprints of the keys you are trusting, and reads the package lists. `librewolf` works the same way. For any
+other repository add it yourself first (see `forge deb source add`).
 
 `source add` shows the fingerprint of the signing key you are trusting for that repository: that key is what everything
 else is checked against. `update` checks the repository's OpenPGP signature, that it has not expired, and the SHA-256 of
@@ -20,9 +21,6 @@ every list; every package download is checked against the list.
 ## LibreWolf
 
 ```bash
-sudo forge deb source add debian        # where the dependencies come from (skip if you already added it)
-sudo forge deb source add librewolf     # the LibreWolf project's own repository
-sudo forge deb update
 sudo forge deb install librewolf        # then start it from the launcher, or run: librewolf
 ```
 

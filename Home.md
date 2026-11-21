@@ -17,6 +17,7 @@ signed binaries from a GitHub release; the base is glibc, with OpenRC as the def
 | Understand and edit `system.toml` | [The declaration](The-declaration) |
 | Install, remove, upgrade software | [Packages](Packages) |
 | Install a program that only ships a `.deb` (Claude Desktop) | [Debian packages](Debian-packages) |
+| Install and update Flatpak applications | [Flatpak](Flatpak) |
 | Go back to an earlier state | [Generations and rollback](Generations-and-rollback) |
 | Update or build the kernel, use a graphics card | [Kernel and graphics](Kernel-and-graphics) |
 | Wi-Fi, firewall, port forwarding, SSH | [Networking](Networking) |

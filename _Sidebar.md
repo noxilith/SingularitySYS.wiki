@@ -6,6 +6,7 @@
 - [The declaration](The-declaration)
 - [Packages](Packages)
 - [Debian packages](Debian-packages)
+- [Flatpak](Flatpak)
 - [Vesper desktop](Vesper)
 - [Generations and rollback](Generations-and-rollback)
 - [Kernel and graphics](Kernel-and-graphics)

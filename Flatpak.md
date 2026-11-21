@@ -20,6 +20,7 @@ applications (their launchers and icons are in `/var/lib/flatpak/exports/share`)
 |---|---|
 | `sudo forge flatpak install org.mozilla.firefox` | Install an application and add it to `flatpaks` in `system.toml` |
 | `sudo forge flatpak install myremote:com.example.App` | The same from another remote |
+| `sudo forge flatpak install ~/Downloads/App.flatpak` | Install a downloaded bundle (also `App.flatpakref`, a file or an address); what was installed, and the remote it came from, is recorded in `flatpaks` |
 | `sudo forge flatpak remove ID` | Remove it (and the runtimes nothing uses any more) |
 | `forge flatpak list` | The installed applications |
 | `forge flatpak search TERM` | Search the remotes |
@@ -36,6 +37,7 @@ flatpaks = ["org.mozilla.firefox", "myremote:com.example.App"]
 ## Limits
 
 - Applications are installed for the whole system, not per user.
+- A `.flatpak` bundle has no repository to update from unless it names one: install a newer bundle the same way to update. `forge apply` cannot fetch such an application again on a fresh system (it says so and goes on).
 - File choosers and other desktop services of a Flatpak application go through portals; the GTK portal is not packaged
   yet, so open and save dialogs may not appear in some applications.
 - Runtimes are large (the Freedesktop and GNOME runtimes are several hundred MiB).

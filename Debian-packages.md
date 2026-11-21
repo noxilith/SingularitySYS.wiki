@@ -59,3 +59,11 @@ Nothing updates by itself: a newer Debian version is only picked up by `forge de
 - A Debian package that expects Debian-only files (`/usr/share/debconf`, `dpkg` databases) may not work.
 - Packages are large: Claude Desktop's dependencies are several hundred megabytes. Downloaded `.deb` files are kept in
   `/var/cache/forge/deb`, which you can empty at any time.
+
+## What the declaration lists
+
+Only the applications you installed (`deb-claude-desktop`, `deb-librewolf`, ...). The libraries such an application needs
+from forge's own packages (`fuse3`, `json-glib`, ...) are recorded with it in `/var/lib/forge/deb/needs.toml` and added
+by `forge apply` for as long as the application is declared: remove the application and they go with it. Declarations
+written by older versions that listed those libraries are tidied the next time you run `forge deb install` or
+`forge deb upgrade`.

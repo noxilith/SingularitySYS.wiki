@@ -101,3 +101,22 @@ keeps the password `root`), `--dry-run` (show the plan only).
 ## 6. Reboot
 
 Remove the stick and reboot. Continue with [First steps](First-steps).
+
+## Install onto a USB or flash drive (a system you carry)
+
+To run SingularitySYS from a drive that you can plug into any computer, boot the live ISO and let forge do the partitioning:
+
+```sh
+cat /proc/partitions                 # find the drive's name, e.g. sdb (the stick you booted from is in memory by now)
+forge strap --usb /dev/sdb
+```
+
+It erases the whole drive (it asks you to type the drive name first, and refuses a drive that is not on the USB bus or
+removable unless you add `--allow-internal`), makes a GPT with a BIOS boot partition, a 512 MiB EFI partition and the
+rest as btrfs, and installs Limine for **both** UEFI and BIOS computers. There is no entry in the computer's firmware
+(the drive is not tied to the machine you installed it from): choose the drive in the boot menu (often F12, F8 or Esc).
+
+Made for flash: the system is compressed (zstd) and written out less often, the kernel waits for the drive to show up,
+and the installed system updates like any other (`forge upgrade` keeps both boot loaders current on the drive).
+A system on a stick is slower than on an internal SSD, and a cheap stick wears out: use a good USB 3 drive or a
+portable SSD.

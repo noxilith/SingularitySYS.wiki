@@ -17,6 +17,15 @@ sudo forge deb install claude-desktop
 else is checked against. `update` checks the repository's OpenPGP signature, that it has not expired, and the SHA-256 of
 every list; every package download is checked against the list.
 
+## LibreWolf
+
+```bash
+sudo forge deb source add debian        # where the dependencies come from (skip if you already added it)
+sudo forge deb source add librewolf     # the LibreWolf project's own repository
+sudo forge deb update
+sudo forge deb install librewolf        # then start it from the launcher, or run: librewolf
+```
+
 ## Everyday commands
 
 | Command | What it does |
